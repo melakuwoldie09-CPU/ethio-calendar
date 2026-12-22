@@ -22,8 +22,8 @@
   <div class="brand">
     <div class="brand-mark">🇪🇹</div>
     <div>
-      <h1>የኢትዮጵያ ቀን መቁጠሪያ</h1>
-      <p>Ethiopian Calendar</p>
+      <h1 data-i18n="appTitle">የኢትዮጵያ ቀን መቁጠሪያ</h1>
+      <p data-i18n="appSubtitle">Ethiopian Calendar</p>
     </div>
   </div>
 </header>
@@ -34,14 +34,14 @@
   <section id="page-home" class="page active">
 
     <div class="welcome-card">
-      <p class="eyebrow">WELCOME</p>
-      <h2>እንኳን ወደ ቀን መቁጠሪያው በደህና መጡ!</h2>
-      <p>ቀን፣ ሰዓትና በዓላትን በአንድ ቦታ ይመልከቱ።</p>
+      <p class="eyebrow" data-i18n="welcomeEyebrow">WELCOME</p>
+      <h2 data-i18n="welcomeTitle">እንኳን ወደ ቀን መቁጠሪያው በደህና መጡ!</h2>
+      <p data-i18n="welcomeText">ቀን፣ ሰዓትና በዓላትን በአንድ ቦታ ይመልከቱ።</p>
     </div>
 
     <div class="today-card">
-      <p class="eyebrow">TODAY</p>
-      <h2>የዛሬ ቀን</h2>
+      <p class="eyebrow" data-i18n="todayEyebrow">TODAY</p>
+      <h2 data-i18n="todayTitle">የዛሬ ቀን</h2>
       <p id="home-ethiopian-date" class="big-date">...</p>
       <p id="home-gregorian-date" class="muted"></p>
       <p id="home-weekday" class="weekday"></p>
@@ -68,19 +68,19 @@
     <div class="quick-grid">
       <button class="quick-card" data-go="calendar">
         <span>📅</span>
-        <b>Calendar</b>
+        <b data-i18n="navCalendar">Calendar</b>
         <small>የወር ቀን መቁጠሪያ</small>
       </button>
 
       <button class="quick-card" data-go="convert">
         <span>🔄</span>
-        <b>Convert</b>
+        <b data-i18n="navConvert">Convert</b>
         <small>ቀን መቀየሪያ</small>
       </button>
 
       <button class="quick-card" data-go="holidays">
         <span>🎉</span>
-        <b>Holidays</b>
+        <b data-i18n="navHolidays">Holidays</b>
         <small>የበዓላት ዝርዝር</small>
       </button>
     </div>
@@ -90,7 +90,7 @@
   <section id="page-calendar" class="page">
     <div class="section-heading">
       <p class="eyebrow">ETHIOPIAN DATE</p>
-      <h2>የኢትዮጵያ ቀን መቁጠሪያ</h2>
+      <h2 data-i18n="calendarTitle">የኢትዮጵያ ቀን መቁጠሪያ</h2>
     </div>
 
     <div class="panel">
@@ -125,7 +125,7 @@
   <section id="page-convert" class="page">
     <div class="section-heading">
       <p class="eyebrow">DATE CONVERTER</p>
-      <h2>ቀን መቀየሪያ</h2>
+      <h2 data-i18n="converterTitle">ቀን መቀየሪያ</h2>
     </div>
 
     <div class="panel converter-panel">
@@ -187,7 +187,7 @@
   <section id="page-holidays" class="page">
     <div class="section-heading">
       <p class="eyebrow">ETHIOPIAN HOLIDAYS</p>
-      <h2>የበዓላት ዝርዝር</h2>
+      <h2 data-i18n="holidaysTitle">የበዓላት ዝርዝር</h2>
       <p class="muted">የሃይማኖትና የባህል በዓላት</p>
     </div>
 
@@ -205,6 +205,42 @@
       ማስታወሻ፦ የእስልምና በዓላት በጨረቃ እይታ ሊለያዩ ይችላሉ።
       አንዳንድ የባህል በዓላትም በክልልና በዓመት ሊለያዩ ይችላሉ።
     </p>
+  </section>
+
+  <!-- SETTINGS -->
+  <section id="page-settings" class="page">
+    <div class="section-heading">
+      <p class="eyebrow" data-i18n="settingsEyebrow">SETTINGS</p>
+      <h2 data-i18n="settingsTitle">ቅንብሮች</h2>
+    </div>
+
+    <div class="panel settings-panel">
+      <h3 data-i18n="languageTitle">ቋንቋ</h3>
+      <p class="muted" data-i18n="languageDescription">የመተግበሪያውን ቋንቋ ይምረጡ</p>
+
+      <div class="language-list" role="radiogroup" aria-label="Language">
+        <label class="language-option">
+          <input type="radio" name="language" value="am">
+          <span>አማርኛ</span>
+          <small>Amharic</small>
+        </label>
+        <label class="language-option">
+          <input type="radio" name="language" value="en">
+          <span>English</span>
+          <small>English</small>
+        </label>
+        <label class="language-option">
+          <input type="radio" name="language" value="om">
+          <span>Afan Oromo</span>
+          <small>Afaan Oromoo</small>
+        </label>
+        <label class="language-option">
+          <input type="radio" name="language" value="ti">
+          <span>ትግርኛ</span>
+          <small>Tigrinya</small>
+        </label>
+      </div>
+    </div>
   </section>
 
   <!-- ABOUT -->
@@ -234,27 +270,32 @@
 <nav class="bottom-nav">
   <button class="nav-item active" data-page="home">
     <span class="nav-icon">⌂</span>
-    <span>Home</span>
+    <span data-i18n="navHome">Home</span>
   </button>
 
   <button class="nav-item" data-page="calendar">
     <span class="nav-icon">▦</span>
-    <span>Calendar</span>
+    <span data-i18n="navCalendar">Calendar</span>
   </button>
 
   <button class="nav-item" data-page="convert">
     <span class="nav-icon">⇄</span>
-    <span>Convert</span>
+    <span data-i18n="navConvert">Convert</span>
   </button>
 
   <button class="nav-item" data-page="holidays">
     <span class="nav-icon">✿</span>
-    <span>Holidays</span>
+    <span data-i18n="navHolidays">Holidays</span>
+  </button>
+
+  <button class="nav-item" data-page="settings">
+    <span class="nav-icon">⚙</span>
+    <span data-i18n="navSettings">Settings</span>
   </button>
 
   <button class="nav-item" data-page="about">
     <span class="nav-icon">ⓘ</span>
-    <span>About</span>
+    <span data-i18n="navAbout">About</span>
   </button>
 </nav>
 

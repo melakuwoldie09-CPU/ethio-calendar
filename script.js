@@ -14,6 +14,194 @@ const WEEKDAYS = [
   "ረቡዕ", "ሐሙስ", "ዓርብ", "ቅዳሜ"
 ];
 
+const TRANSLATIONS = {
+  am: {
+    appTitle: "የኢትዮጵያ ቀን መቁጠሪያ",
+    appSubtitle: "Ethiopian Calendar",
+    welcomeEyebrow: "እንኳን ደህና መጡ",
+    welcomeTitle: "እንኳን ወደ ቀን መቁጠሪያው በደህና መጡ!",
+    welcomeText: "ቀን፣ ሰዓትና በዓላትን በአንድ ቦታ ይመልከቱ።",
+    todayEyebrow: "ዛሬ",
+    todayTitle: "የዛሬ ቀን",
+    settingsEyebrow: "ቅንብሮች",
+    settingsTitle: "ቅንብሮች",
+    languageTitle: "ቋንቋ",
+    languageDescription: "የመተግበሪያውን ቋንቋ ይምረጡ",
+    navSettings: "ቅንብሮች",
+    navHome: "መነሻ",
+    navCalendar: "ቀን መቁጠሪያ",
+    navConvert: "መቀየሪያ",
+    navHolidays: "በዓላት",
+    navAbout: "ስለ መተግበሪያ",
+    calendarTitle: "የኢትዮጵያ ቀን መቁጠሪያ",
+    converterTitle: "ቀን መቀየሪያ",
+    holidaysTitle: "የበዓላት ዝርዝር",
+    categoryOrthodox: "ኦርቶዶክስ",
+    categoryMuslim: "ሙስሊም",
+    categoryEthnic: "ባህላዊ",
+    categoryNational: "ብሔራዊ",
+    countdown: "ቀሪ",
+    days: "ቀናት",
+    today: "ዛሬ",
+    months: ["መስከረም", "ጥቅምት", "ኅዳር", "ታኅሣሥ", "ጥር", "የካቲት", "መጋቢት", "ሚያዝያ", "ግንቦት", "ሰኔ", "ሐምሌ", "ነሐሴ", "ጳጉሜ"]
+  },
+  en: {
+    appTitle: "Ethiopian Calendar",
+    appSubtitle: "Ethiopian Calendar",
+    welcomeEyebrow: "WELCOME",
+    welcomeTitle: "Welcome to the Ethiopian Calendar!",
+    welcomeText: "View dates, time and holidays in one place.",
+    todayEyebrow: "TODAY",
+    todayTitle: "Today's Date",
+    settingsEyebrow: "SETTINGS",
+    settingsTitle: "Settings",
+    languageTitle: "Language",
+    languageDescription: "Choose the application language",
+    navSettings: "Settings",
+    navHome: "Home",
+    navCalendar: "Calendar",
+    navConvert: "Convert",
+    navHolidays: "Holidays",
+    navAbout: "About",
+    calendarTitle: "Ethiopian Calendar",
+    converterTitle: "Date Converter",
+    holidaysTitle: "Holidays",
+    categoryOrthodox: "Orthodox",
+    categoryMuslim: "Muslim",
+    categoryEthnic: "Cultural",
+    categoryNational: "National",
+    countdown: "",
+    days: "days left",
+    today: "Today",
+    months: ["Meskerem", "Tikimt", "Hidar", "Tahsas", "Tir", "Yekatit", "Megabit", "Miyazya", "Ginbot", "Sene", "Hamle", "Nehasse", "Pagume"]
+  },
+  om: {
+    appTitle: "Dhaha Itoophiyaa",
+    appSubtitle: "Ethiopian Calendar",
+    welcomeEyebrow: "BAGA NAGAAAN DHUFTE",
+    welcomeTitle: "Baga gara Dahaa Itoophiyaatti dhuftan!",
+    welcomeText: "Guyyaa, sa'aatii fi ayyaanoo bakka tokkootti ilaalaa.",
+    todayEyebrow: "HAR'AA",
+    todayTitle: "Guyyaa Har'aa",
+    settingsEyebrow: "QINDOOMINA",
+    settingsTitle: "Qindoomina",
+    languageTitle: "Afaan",
+    languageDescription: "Afaan aplikeeshinii filadhu",
+    navSettings: "Qindoomina",
+    navHome: "Mana",
+    navCalendar: "Dhaha",
+    navConvert: "Jijjiirraa",
+    navHolidays: "Ayyaana",
+    navAbout: "Waa'ee",
+    calendarTitle: "Dhaha Itoophiyaa",
+    converterTitle: "Jijjiirraa Guyyaa",
+    holidaysTitle: "Ayyaanoo",
+    categoryOrthodox: "Ortodoks",
+    categoryMuslim: "Musliima",
+    categoryEthnic: "Aadaa",
+    categoryNational: "Biyyaalessaa",
+    countdown: "Guyyaa",
+    days: "hafan",
+    today: "Har'a",
+    months: ["Fulbaana", "Onkololeessa", "Sadaasa", "Muddee", "Amajjii", "Gurraandhala", "Bitooteessa", "Ebla", "Caamsaa", "Waxabajjii", "Adoolessa", "Hagayya", "Qumma"]
+  },
+  ti: {
+    appTitle: "ዓዱ ኣቆላታት ኢትዮጵያ",
+    appSubtitle: "Ethiopian Calendar",
+    welcomeEyebrow: "እንቋዕ ብደሓን",
+    welcomeTitle: "እንቋዕ ናብ ናይ ኢትዮጵያ ዓዱ ብደሓን መጻእኩም!",
+    welcomeText: "ዕለት፡ ሰዓትን በዓላትን ኣብ ሓደ ቦታ ርአ።",
+    todayEyebrow: "ሎሚ",
+    todayTitle: "ዕለት ሎሚ",
+    settingsEyebrow: "ቅንብራት",
+    settingsTitle: "ቅንብራት",
+    languageTitle: "ቋንቋ",
+    languageDescription: "ቋንቋ ናይ ኣፕሊኬሽን ምረጹ",
+    navSettings: "ቅንብራት",
+    navHome: "መበገሲ",
+    navCalendar: "ዓዱ",
+    navConvert: "ምቕያር",
+    navHolidays: "በዓላት",
+    navAbout: "ብዛዕባ",
+    calendarTitle: "ዓዱ ኣቆላታት ኢትዮጵያ",
+    converterTitle: "ምቕያር ዕለት",
+    holidaysTitle: "ዝርዝር በዓላት",
+    categoryOrthodox: "ኦርቶዶክስ",
+    categoryMuslim: "ሙስልም",
+    categoryEthnic: "ባህላዊ",
+    categoryNational: "ብሄራዊ",
+    countdown: "ዕለታት",
+    days: "ተረፈ",
+    today: "ሎሚ",
+    months: ["መስከረም", "ጥቅምት", "ኅዳር", "ታኅሣሥ", "ጥር", "የካቲት", "መጋቢት", "ሚያዝያ", "ግንቦት", "ሰኔ", "ሐምሌ", "ነሐሴ", "ጳጉሜ"]
+  }
+};
+
+let currentLanguage = localStorage.getItem("ethiopian-calendar-language") || "am";
+
+function applyLanguage(language) {
+  if (!TRANSLATIONS[language]) {
+    language = "am";
+  }
+
+  currentLanguage = language;
+  document.documentElement.lang =
+    language === "om" ? "om" : language === "ti" ? "ti" : language;
+
+  const strings = TRANSLATIONS[language];
+  ETH_MONTHS.splice(0, ETH_MONTHS.length, ...strings.months);
+
+  document.querySelectorAll("[data-i18n]").forEach(element => {
+    const key = element.dataset.i18n;
+    if (strings[key]) {
+      element.textContent = strings[key];
+    }
+  });
+
+  document.title = strings.appTitle;
+
+  document.querySelectorAll(
+    'input[name="language"]'
+  ).forEach(input => {
+    input.checked = input.value === language;
+  });
+
+  updateHome();
+  updateClock();
+  renderCalendar();
+  renderHolidays(
+    document.querySelector(".holiday-filter.active")?.dataset.category || "all"
+  );
+}
+
+function getHolidayCountdown(month, day) {
+  const today = getTodayUTC();
+  const todayEth = gregorianToEthiopian(today);
+  let target = ethiopianToGregorian(day, month, todayEth.year);
+
+  if (target < today) {
+    target = ethiopianToGregorian(day, month, todayEth.year + 1);
+  }
+
+  const remaining = Math.ceil(
+    (target.getTime() - today.getTime()) / 86400000
+  );
+
+  if (remaining === 0) {
+    return TRANSLATIONS[currentLanguage].today;
+  }
+
+  if (currentLanguage === "en") {
+    return `${remaining} ${TRANSLATIONS[currentLanguage].days}`;
+  }
+
+  if (currentLanguage === "om") {
+    return `${remaining} ${TRANSLATIONS[currentLanguage].countdown} ${TRANSLATIONS[currentLanguage].days}`;
+  }
+
+  return `${TRANSLATIONS[currentLanguage].countdown} ${remaining} ${TRANSLATIONS[currentLanguage].days}`;
+}
+
 // ======================================
 // HOLIDAYS DATA
 // ======================================
@@ -23,6 +211,8 @@ const HOLIDAYS = [
   {
     name: "እንቁጣጣሽ",
     date: "መስከረም 1",
+    month: 0,
+    day: 1,
     category: "orthodox",
     categoryName: "ኦርቶዶክስ",
     icon: "🌼",
@@ -31,6 +221,8 @@ const HOLIDAYS = [
   {
     name: "መስቀል",
     date: "መስከረም 17",
+    month: 0,
+    day: 17,
     category: "orthodox",
     categoryName: "ኦርቶዶክስ",
     icon: "🔥",
@@ -39,6 +231,8 @@ const HOLIDAYS = [
   {
     name: "ገና",
     date: "ጥር 29",
+    month: 4,
+    day: 29,
     category: "orthodox",
     categoryName: "ኦርቶዶክስ",
     icon: "🎄",
@@ -47,6 +241,8 @@ const HOLIDAYS = [
   {
     name: "ጥምቀት",
     date: "ጥር 11",
+    month: 4,
+    day: 11,
     category: "orthodox",
     categoryName: "ኦርቶዶክስ",
     icon: "💧",
@@ -117,6 +313,8 @@ const HOLIDAYS = [
   {
     name: "የአድዋ ድል በዓል",
     date: "የካቲት 23",
+    month: 5,
+    day: 23,
     category: "national",
     categoryName: "ብሔራዊ",
     icon: "🇪🇹",
@@ -125,6 +323,8 @@ const HOLIDAYS = [
   {
     name: "የሰራተኞች ቀን",
     date: "ሚያዝያ 23",
+    month: 7,
+    day: 23,
     category: "national",
     categoryName: "ብሔራዊ",
     icon: "👷",
@@ -590,22 +790,53 @@ function renderHolidays(category = "all") {
     symbol.textContent = holiday.icon;
 
     const details = document.createElement("div");
+    details.className = "holiday-details";
 
     const name = document.createElement("strong");
     name.textContent = holiday.name;
 
     const date = document.createElement("small");
-    date.textContent = holiday.date;
+    if (
+      Number.isInteger(holiday.month) &&
+      Number.isInteger(holiday.day)
+    ) {
+      date.textContent =
+        `${ETH_MONTHS[holiday.month]} ${holiday.day}`;
+    } else {
+      date.textContent = holiday.date;
+    }
 
     const categoryLabel = document.createElement("span");
     categoryLabel.className = "holiday-category";
-    categoryLabel.textContent = holiday.categoryName;
+    const categoryKey = {
+      orthodox: "categoryOrthodox",
+      muslim: "categoryMuslim",
+      ethnic: "categoryEthnic",
+      national: "categoryNational"
+    }[holiday.category];
+    categoryLabel.textContent =
+      TRANSLATIONS[currentLanguage][categoryKey] ||
+      holiday.categoryName;
 
     const note = document.createElement("p");
     note.className = "muted";
     note.textContent = holiday.note;
 
     details.append(name, date, categoryLabel, note);
+
+    if (
+      Number.isInteger(holiday.month) &&
+      Number.isInteger(holiday.day)
+    ) {
+      const countdown = document.createElement("span");
+      countdown.className = "holiday-countdown";
+      countdown.textContent = getHolidayCountdown(
+        holiday.month,
+        holiday.day
+      );
+      details.appendChild(countdown);
+    }
+
     item.append(symbol, details);
 
     list.appendChild(item);
@@ -629,6 +860,22 @@ document.querySelectorAll(".holiday-filter").forEach(button => {
 });
 
 // ======================================
+// LANGUAGE SETTINGS
+// ======================================
+
+document.querySelectorAll(
+  'input[name="language"]'
+).forEach(input => {
+  input.addEventListener("change", () => {
+    localStorage.setItem(
+      "ethiopian-calendar-language",
+      input.value
+    );
+    applyLanguage(input.value);
+  });
+});
+
+// ======================================
 // SERVICE WORKER
 // ======================================
 
@@ -648,9 +895,5 @@ if ("serviceWorker" in navigator) {
 // START APP
 // ======================================
 
-updateHome();
-updateClock();
+applyLanguage(currentLanguage);
 setInterval(updateClock, 1000);
-
-renderCalendar();
-renderHolidays();

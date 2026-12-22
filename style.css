@@ -459,11 +459,72 @@ select {
   font-size: 10px;
 }
 
+.holiday-details {
+  min-width: 0;
+  flex: 1;
+}
+
+.holiday-countdown {
+  display: inline-block;
+  margin-top: 7px;
+  padding: 5px 9px;
+  border-radius: 10px;
+  background: #edf7f0;
+  color: var(--dark-green);
+  font-size: 11px;
+  font-weight: bold;
+}
+
 .small-note {
   color: var(--muted);
   font-size: 11px;
   line-height: 1.7;
   margin: 13px 3px;
+}
+
+/* SETTINGS */
+
+.settings-panel h3 {
+  color: var(--dark-green);
+  margin-bottom: 5px;
+}
+
+.language-list {
+  display: grid;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.language-option {
+  display: grid;
+  grid-template-columns: 22px 1fr;
+  align-items: center;
+  column-gap: 8px;
+  padding: 12px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: #fbfdfb;
+  cursor: pointer;
+}
+
+.language-option:has(input:checked) {
+  border-color: var(--green);
+  background: #edf7f0;
+}
+
+.language-option input {
+  grid-row: 1 / 3;
+  accent-color: var(--green);
+}
+
+.language-option span {
+  font-weight: bold;
+  color: var(--ink);
+}
+
+.language-option small {
+  color: var(--muted);
+  margin-top: 2px;
 }
 
 /* ABOUT */
@@ -516,7 +577,7 @@ select {
   right: 0;
   bottom: 0;
   display: grid;
-  grid-template-columns: repeat(5, 1fr);
+  grid-template-columns: repeat(6, 1fr);
   padding: 7px 4px calc(7px + env(safe-area-inset-bottom));
   background: rgba(255,255,255,.97);
   border-top: 1px solid var(--border);
