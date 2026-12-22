@@ -1,12 +1,14 @@
 
-const CACHE_NAME = "ethiopian-calendar-v2";
+const CACHE_NAME = "ethiopian-calendar-v3";
 
 const FILES_TO_CACHE = [
   "./",
   "./index.html",
   "./style.css",
   "./script.js",
-  "./manifest.json"
+  "./manifest.json",
+  "./icon-192.png",
+  "./icon-512.png"
 ];
 
 // Install service worker
