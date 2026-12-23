@@ -15,8 +15,8 @@
 <header class="app-header">
   <div class="creator-banner">
     <strong>Melaku Woldie</strong>
-    <span>ID: GUR = 01207/17</span>
-    <span>Information System</span>
+    <span data-i18n="creatorId">ID: GUR = 01207/17</span>
+    <span data-i18n="creatorDepartment">Information System</span>
   </div>
 
   <div class="brand">
@@ -49,17 +49,17 @@
 
     <!-- CLOCK -->
     <div class="panel clock-panel">
-      <p class="eyebrow">ETHIOPIAN & INTERNATIONAL TIME</p>
-      <h2>የሰዓት ስርዓት</h2>
+      <p class="eyebrow" data-i18n="timeEyebrow">ETHIOPIAN & INTERNATIONAL TIME</p>
+      <h2 data-i18n="clockTitle">የሰዓት ስርዓት</h2>
 
       <div class="clock-box">
-        <p>የኢትዮጵያ ሰዓት</p>
+        <p data-i18n="ethiopianTime">የኢትዮጵያ ሰዓት</p>
         <div id="ethiopian-clock" class="clock-time">12:00:00</div>
         <p id="ethiopian-period" class="clock-period">ጠዋት</p>
       </div>
 
       <div class="clock-box international-clock">
-        <p>International Time</p>
+        <p data-i18n="internationalTime">International Time</p>
         <div id="international-clock" class="clock-time">06:00:00</div>
         <p id="international-date" class="clock-period"></p>
       </div>
@@ -69,19 +69,19 @@
       <button class="quick-card" data-go="calendar">
         <span>📅</span>
         <b data-i18n="navCalendar">Calendar</b>
-        <small>የወር ቀን መቁጠሪያ</small>
+        <small data-i18n="quickCalendar">የወር ቀን መቁጠሪያ</small>
       </button>
 
       <button class="quick-card" data-go="convert">
         <span>🔄</span>
         <b data-i18n="navConvert">Convert</b>
-        <small>ቀን መቀየሪያ</small>
+        <small data-i18n="quickConvert">ቀን መቀየሪያ</small>
       </button>
 
       <button class="quick-card" data-go="holidays">
         <span>🎉</span>
         <b data-i18n="navHolidays">Holidays</b>
-        <small>የበዓላት ዝርዝር</small>
+        <small data-i18n="quickHolidays">የበዓላት ዝርዝር</small>
       </button>
     </div>
   </section>
@@ -89,7 +89,7 @@
   <!-- CALENDAR -->
   <section id="page-calendar" class="page">
     <div class="section-heading">
-      <p class="eyebrow">ETHIOPIAN DATE</p>
+      <p class="eyebrow" data-i18n="dateEyebrow">ETHIOPIAN DATE</p>
       <h2 data-i18n="calendarTitle">የኢትዮጵያ ቀን መቁጠሪያ</h2>
     </div>
 
@@ -104,53 +104,53 @@
       </div>
 
       <div class="weekdays">
-        <span>እሑድ</span>
-        <span>ሰኞ</span>
-        <span>ማክሰኞ</span>
-        <span>ረቡዕ</span>
-        <span>ሐሙስ</span>
-        <span>ዓርብ</span>
-        <span>ቅዳሜ</span>
+        <span data-weekday="0">እሑድ</span>
+        <span data-weekday="1">ሰኞ</span>
+        <span data-weekday="2">ማክሰኞ</span>
+        <span data-weekday="3">ረቡዕ</span>
+        <span data-weekday="4">ሐሙስ</span>
+        <span data-weekday="5">ዓርብ</span>
+        <span data-weekday="6">ቅዳሜ</span>
       </div>
 
       <div id="calendar-grid" class="calendar-grid"></div>
     </div>
 
     <div id="selected-date-info" class="info-panel">
-      ቀን ይምረጡ።
+      <span data-i18n="dateSelectInfo">ቀን ይምረጡ።</span>
     </div>
   </section>
 
   <!-- CONVERTER -->
   <section id="page-convert" class="page">
     <div class="section-heading">
-      <p class="eyebrow">DATE CONVERTER</p>
+      <p class="eyebrow" data-i18n="converterEyebrow">DATE CONVERTER</p>
       <h2 data-i18n="converterTitle">ቀን መቀየሪያ</h2>
     </div>
 
     <div class="panel converter-panel">
       <div class="field-group">
-        <label for="gregorian-input">Gregorian Date → Ethiopian Date</label>
+        <label for="gregorian-input" data-i18n="gregorianDateLabel">Gregorian Date → Ethiopian Date</label>
         <input type="date" id="gregorian-input">
         <button id="gregorian-convert" class="primary-button">
-          ወደ ኢትዮጵያ ቀይር
+          <span data-i18n="convertToEthiopian">ወደ ኢትዮጵያ ቀይር</span>
         </button>
-        <p id="gregorian-result" class="result-box">ውጤቱ እዚህ ይታያል።</p>
+        <p id="gregorian-result" class="result-box" data-i18n="resultPlaceholder">ውጤቱ እዚህ ይታያል።</p>
       </div>
 
       <div class="form-divider"></div>
 
       <div class="field-group">
-        <label>ኢትዮጵያዊ ቀን → Gregorian Date</label>
+        <label data-i18n="ethiopianDateLabel">ኢትዮጵያዊ ቀን → Gregorian Date</label>
 
         <div class="input-row">
           <div>
-            <label for="eth-day">ቀን</label>
+            <label for="eth-day" data-i18n="dayLabel">ቀን</label>
             <input type="number" id="eth-day" min="1" max="30" value="1">
           </div>
 
           <div>
-            <label for="eth-month">ወር</label>
+            <label for="eth-month" data-i18n="monthLabel">ወር</label>
             <select id="eth-month">
               <option value="0">መስከረም</option>
               <option value="1">ጥቅምት</option>
@@ -169,16 +169,16 @@
           </div>
 
           <div>
-            <label for="eth-year">ዓመት</label>
+            <label for="eth-year" data-i18n="yearLabel">ዓመት</label>
             <input type="number" id="eth-year" min="1" value="2018">
           </div>
         </div>
 
         <button id="ethiopian-convert" class="primary-button">
-          ወደ Gregorian ቀይር
+          <span data-i18n="convertToGregorian">ወደ Gregorian ቀይር</span>
         </button>
 
-        <p id="ethiopian-result" class="result-box">ውጤቱ እዚህ ይታያል።</p>
+        <p id="ethiopian-result" class="result-box" data-i18n="resultPlaceholder">ውጤቱ እዚህ ይታያል።</p>
       </div>
     </div>
   </section>
@@ -186,24 +186,48 @@
   <!-- HOLIDAYS -->
   <section id="page-holidays" class="page">
     <div class="section-heading">
-      <p class="eyebrow">ETHIOPIAN HOLIDAYS</p>
+      <p class="eyebrow" data-i18n="holidaysEyebrow">ETHIOPIAN HOLIDAYS</p>
       <h2 data-i18n="holidaysTitle">የበዓላት ዝርዝር</h2>
-      <p class="muted">የሃይማኖትና የባህል በዓላት</p>
+      <p class="muted" data-i18n="holidaysSubtitle">የሃይማኖትና የባህል በዓላት</p>
     </div>
 
     <div class="holiday-tabs">
-      <button class="holiday-filter active" data-category="all">ሁሉም</button>
-      <button class="holiday-filter" data-category="orthodox">ኦርቶዶክስ</button>
-      <button class="holiday-filter" data-category="muslim">ሙስሊም</button>
-      <button class="holiday-filter" data-category="ethnic">ብሔር</button>
-      <button class="holiday-filter" data-category="national">ብሔራዊ</button>
+      <button class="holiday-filter active" data-category="all" data-i18n="filterAll">ሁሉም</button>
+      <button class="holiday-filter" data-category="orthodox" data-i18n="filterOrthodox">ኦርቶዶክስ</button>
+      <button class="holiday-filter" data-category="muslim" data-i18n="filterMuslim">ሙስሊም</button>
+      <button class="holiday-filter" data-category="ethnic" data-i18n="filterEthnic">ብሔር</button>
+      <button class="holiday-filter" data-category="national" data-i18n="filterNational">ብሔራዊ</button>
+    </div>
+
+    <div class="upcoming-card" aria-live="polite">
+      <p class="upcoming-label" data-i18n="upcomingLabel">የሚቀጥለው በዓል</p>
+      <div class="upcoming-event">
+        <span id="upcoming-holiday-icon" class="upcoming-holiday-icon"></span>
+        <div>
+          <h3 id="upcoming-holiday-name"></h3>
+          <p id="upcoming-holiday-date"></p>
+        </div>
+      </div>
+      <div class="upcoming-countdown">
+        <div class="countdown-unit">
+          <strong id="upcoming-days">--</strong>
+          <span data-i18n="countdownDaysLabel">ቀናት</span>
+        </div>
+        <div class="countdown-unit">
+          <strong id="upcoming-hours">--</strong>
+          <span data-i18n="countdownHoursLabel">ሰዓታት</span>
+        </div>
+        <div class="countdown-unit">
+          <strong id="upcoming-minutes">--</strong>
+          <span data-i18n="countdownMinutesLabel">ደቂቃዎች</span>
+        </div>
+      </div>
     </div>
 
     <div id="holiday-list" class="holiday-list"></div>
 
     <p class="small-note">
-      ማስታወሻ፦ የእስልምና በዓላት በጨረቃ እይታ ሊለያዩ ይችላሉ።
-      አንዳንድ የባህል በዓላትም በክልልና በዓመት ሊለያዩ ይችላሉ።
+      <span data-i18n="holidayNote">ማስታወሻ፦ የእስልምና በዓላት በጨረቃ እይታ ሊለያዩ ይችላሉ።</span>
     </p>
   </section>
 
@@ -220,6 +244,11 @@
 
       <div class="language-list" role="radiogroup" aria-label="Language">
         <label class="language-option">
+          <input type="radio" name="language" value="ti">
+          <span>ትግርኛ</span>
+          <small>Tigrinya</small>
+        </label>
+        <label class="language-option">
           <input type="radio" name="language" value="am">
           <span>አማርኛ</span>
           <small>Amharic</small>
@@ -234,11 +263,6 @@
           <span>Afan Oromo</span>
           <small>Afaan Oromoo</small>
         </label>
-        <label class="language-option">
-          <input type="radio" name="language" value="ti">
-          <span>ትግርኛ</span>
-          <small>Tigrinya</small>
-        </label>
       </div>
     </div>
   </section>
@@ -246,20 +270,20 @@
   <!-- ABOUT -->
   <section id="page-about" class="page">
     <div class="section-heading">
-      <p class="eyebrow">ABOUT THIS APP</p>
-      <h2>ስለ App ይህ</h2>
+      <p class="eyebrow" data-i18n="aboutEyebrow">ABOUT THIS APP</p>
+      <h2 data-i18n="aboutTitle">ስለ App ይህ</h2>
     </div>
 
     <div class="panel about-panel">
       <div class="about-logo">🇪🇹</div>
-      <h3>የኢትዮጵያ ቀን መቁጠሪያ</h3>
-      <p class="muted">Ethiopian Calendar Application</p>
+      <h3 data-i18n="appTitle">የኢትዮጵያ ቀን መቁጠሪያ</h3>
+      <p class="muted" data-i18n="aboutSubtitle">Ethiopian Calendar Application</p>
 
       <div class="about-details">
-        <p><span>Developer</span><strong>Melaku Woldie</strong></p>
-        <p><span>ID Number</span><strong>GUR = 01207/17</strong></p>
-        <p><span>Department</span><strong>Information System</strong></p>
-        <p><span>Version</span><strong>2.0</strong></p>
+        <p><span data-i18n="developerLabel">Developer</span><strong>Melaku Woldie</strong></p>
+        <p><span data-i18n="idLabel">ID Number</span><strong>GUR = 01207/17</strong></p>
+        <p><span data-i18n="departmentLabel">Department</span><strong>Information System</strong></p>
+        <p><span data-i18n="versionLabel">Version</span><strong>2.0</strong></p>
       </div>
     </div>
   </section>

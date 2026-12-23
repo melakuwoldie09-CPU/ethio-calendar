@@ -3,7 +3,9 @@ Ethiopian Calendar
 Android app:
 Install the separate ethio-calendar.apk file on an Android phone. If prompted, allow
 your browser or file manager to install apps from this source. The APK is
-signed with a debug key for personal testing.
+signed with a local debug key for personal testing. If you already installed an
+older build, uninstall it before installing this APK because it uses a different
+signing key.
 
 This ZIP contains the web app files.
 
